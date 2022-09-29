@@ -12,6 +12,21 @@ git fetch --all
 
 git pull --all
 
+## 暂存命令的作用
+可以将git工作区的代码更改暂存，之后就可以执行git pull、git merge之类的命令
+
+暂存命令
+git stash save "暂存的备注"
+直接执行git stash也可以达到暂存的目的，但是连续多次暂存后容易让人混淆哪次暂存了哪些代码
+
+查看暂存记录
+git stash list
+取回暂存代码
+git stash pop
+取消【取消暂存代码】
+
+git reset --hard
+
 ## 子模块的添加
 添加子模块非常简单，命令如下：
 
